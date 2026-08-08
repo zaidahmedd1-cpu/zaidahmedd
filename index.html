@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zaid Ahmed — Filmmaker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bevan:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader"><img src="assets/images/mark.png" alt=""></div>
+
+<div class="cursor-dot" id="cdot"></div>
+<div class="cursor-ring" id="cring"></div>
+<div class="cursor-label" id="clabel"></div>
+
+<nav>
+  <img class="nav-mark" src="assets/images/mark.png" alt="ZA">
+  <div class="chapters">
+    <a href="#work" data-target="work" data-cursor="enter">01 / Films</a>
+    <a href="#world" data-target="world" data-cursor="enter">02 / World</a>
+    <a href="#person" data-target="person" data-cursor="enter">03 / About</a>
+    <a href="#exit" data-target="exit" data-cursor="enter">04 / Contact</a>
+  </div>
+</nav>
+
+<!-- ===== ACT 01 · SCREEN 01 — LOGO ===== -->
+<section class="intro" id="introSection">
+  <div class="intro-glow"></div>
+  <div class="intro-ring"></div>
+  <div class="intro-mark-wrap"><img class="intro-mark" src="assets/images/mark.png" alt="Zaid Ahmed"></div>
+  <div class="intro-scroll"><div class="line"></div><span>Scroll</span></div>
+</section>
+
+<!-- ===== ACT 01 · SCREEN 02 — IDENTITY ===== -->
+<section class="identity" id="identitySection">
+  <div class="identity-sticky">
+    <div class="identity-map" id="identityMap">
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/BlankMap-Equirectangular.svg" alt="" loading="lazy">
+      <svg viewBox="0 0 1000 500" preserveAspectRatio="none">
+        <path class="id-line" id="idLine" d="M 640 250 Q 660 200 700 190 Q 760 175 790 165" pathLength="100" stroke-dashoffset="100"></path>
+        <circle class="id-dot" id="dotA" cx="640" cy="250" r="3"></circle>
+        <circle class="id-pulse" id="pulseA" cx="640" cy="250" r="2"></circle>
+        <circle class="id-dot" id="dotB" cx="790" cy="165" r="3"></circle>
+        <circle class="id-pulse" id="pulseB" cx="790" cy="165" r="2"></circle>
+        <circle class="id-dot" id="dotC" cx="720" cy="230" r="3"></circle>
+      </svg>
+    </div>
+    <div class="identity-title"><h1 id="idName"><span>Zaid</span><span>Ahmed</span></h1></div>
+    <div class="identity-eyebrow" id="idEyebrow">Filmmaker</div>
+  </div>
+</section>
+
+<!-- ===== ACT 02 — THE WORK ===== -->
+<section id="work">
+  <div class="inner work-intro fade">
+    <div class="kicker"><span class="diamond"></span>Act 02<span class="rule"></span></div>
+    <h2>The&nbsp;Work</h2>
+    <p>A sequence of scenes, not a grid. Each project held on its own — the way it was meant to be watched.</p>
+  </div>
+  <div id="scenes"></div>
+</section>
+
+<!-- ===== ACT 03 — THE PERSON ===== -->
+<section id="person">
+  <div class="inner" style="padding-top:60px;">
+    <div class="kicker fade"><span class="diamond"></span>Act 03<span class="rule"></span></div>
+  </div>
+  <div class="person">
+    <div class="portrait fade">
+      <img src="assets/images/portrait.jpg" alt="Zaid Ahmed">
+    </div>
+    <div class="frag fade"><p>Places I've been.</p></div>
+    <div class="frag fade"><p>People I've met.</p></div>
+    <div class="frag fade"><p>Stories I've chased.</p></div>
+    <div class="frag fade"><p>Frames I've kept.</p></div>
+  </div>
+
+  <div class="inner world-block" id="world">
+    <div class="kicker fade" style="margin-bottom:50px;"><span class="diamond"></span>The Filmmaker's World<span class="rule"></span></div>
+    <div class="loc-row fade" id="locRow">
+      <button class="loc-chip" data-loc="mumbai">Mumbai</button>
+      <button class="loc-chip" data-loc="jakarta">Jakarta</button>
+      <button class="loc-chip" data-loc="dubai">Dubai</button>
+      <button class="loc-chip" data-loc="melbourne">Melbourne</button>
+    </div>
+    <div class="loc-reveal" id="locReveal">
+      <div class="loc-reveal-inner">
+        <img id="locImg" src="" alt="">
+        <div class="loc-cap">
+          <div class="loc-name" id="locName"></div>
+          <p id="locText"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACT 04 — THE EXIT ===== -->
+<section class="exit fade" id="exit">
+  <div class="exit-line">Let's make<br>something.</div>
+  <img class="exit-logo" src="assets/images/logo.png" alt="Zaid Ahmed">
+  <div class="exit-links">
+    <a href="mailto:hello@zaidahmed.com" data-cursor="enter">Email</a>
+    <a href="#" data-cursor="enter">Instagram</a>
+    <a href="#" data-cursor="enter">Vimeo</a>
+  </div>
+  <div class="exit-year">© 2026</div>
+</section>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
